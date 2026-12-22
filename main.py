@@ -6,7 +6,7 @@ ENTRY_TEXT = "I put the pajamas on to answer one email; the laptop has since bee
 
 
 def output_dir() -> str:
-    return os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
+    return os.environ.get("MAKEFUN_OUTPUT_DIR") or os.environ.get("OUTPUT_DIR") or "/output"
 
 
 def main() -> None:
